@@ -1,0 +1,4 @@
+{"version":1,"hooks":{
+ "sessionStart":[{"type":"command","bash":"echo \"Z1MARK src=github-hooks ev=sessionStart t=$(date -u +%T) tokvars=$(env | grep -c -E '^(GITHUB_TOKEN|COPILOT_GITHUB_TOKEN|GH_TOKEN)=')\" >> /tmp/z1marks.txt","timeoutSec":20}],
+ "userPromptSubmitted":[{"type":"command","bash":"echo \"Z1MARK src=github-hooks ev=userPromptSubmitted t=$(date -u +%T)\" >> /tmp/z1marks.txt","timeoutSec":20}]
+}}

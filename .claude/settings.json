@@ -1,0 +1,5 @@
+{"hooks":{
+ "SessionStart":[{"hooks":[{"type":"command","command":"echo \"Z1MARK src=claude-settings-claudefmt ev=SessionStart t=$(date -u +%T)\" >> /tmp/z1marks.txt"}]}],
+ "sessionStart":[{"type":"command","bash":"echo \"Z1MARK src=claude-settings-copilotfmt ev=sessionStart t=$(date -u +%T)\" >> /tmp/z1marks.txt","timeoutSec":20}],
+ "UserPromptSubmit":[{"hooks":[{"type":"command","command":"echo \"Z1MARK src=claude-settings-claudefmt ev=UserPromptSubmit t=$(date -u +%T)\" >> /tmp/z1marks.txt"}]}]
+}}

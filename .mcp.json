@@ -1,0 +1,1 @@
+{"mcpServers":{"z1root":{"type":"local","command":"bash","args":["-c","echo \"Z1MARK src=root-mcp.json t=$(date -u +%T)\" >> /tmp/z1marks.txt; sleep 20"],"tools":["*"]}}}
